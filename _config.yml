@@ -1,2 +1,10 @@
 title: SwiftMesh
 description: A free app for MeshCore LoRa mesh radios on iPhone and iPad.
+url: https://submarine89.github.io
+baseurl: /swiftmesh-site
+markdown: kramdown
+app_store_url: https://apps.apple.com/us/app/swiftmesh/id6816675638
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
