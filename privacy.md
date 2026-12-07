@@ -61,8 +61,9 @@ you choose:
 SwiftMesh asks for your location only to show you on the map, share your
 position on the mesh when you choose, check line of sight, and record coverage
 while wardriving. Wardriving can continue with the screen off while a session
-is running. Your location is not sent to the developer. The only service that
-receives it is Open-Meteo, and only when you analyze line of sight (see above).
+is running. Your location is not sent to the developer. It is sent to
+Open-Meteo when you analyze line of sight, and to the services you turn on
+above, as described in those sections.
 
 ## Reporting a problem
 
