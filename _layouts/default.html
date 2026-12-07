@@ -6,7 +6,7 @@
   {% assign page_title = page.title | default: site.title %}
   <title>{% if page.url == '/' %}SwiftMesh: MeshCore LoRa mesh messenger{% else %}{{ page_title }} | SwiftMesh{% endif %}</title>
   <meta name="description" content="{{ page.description | default: site.description }}">
-  <meta name="theme-color" content="#070b10">
+  <meta name="theme-color" content="#121110">
   <meta name="apple-itunes-app" content="app-id=6816675638">
   <meta property="og:title" content="{{ page_title }}">
   <meta property="og:description" content="{{ page.description | default: site.description }}">
@@ -24,10 +24,11 @@
         <span>SwiftMesh</span>
       </a>
       <nav aria-label="Primary">
-        <a href="{{ '/getting-started.html' | relative_url }}">Getting started</a>
+        <a class="hide-sm" href="{{ '/getting-started.html' | relative_url }}">Getting started</a>
         <a href="{{ '/faq.html' | relative_url }}">FAQ</a>
-        <a href="{{ '/changelog.html' | relative_url }}">Changelog</a>
-        <a href="{{ '/support.html' | relative_url }}">Support</a>
+        <a class="hide-sm" href="{{ '/changelog.html' | relative_url }}">Changelog</a>
+        <a class="hide-sm" href="{{ '/support.html' | relative_url }}">Support</a>
+        <a class="get" href="{{ site.app_store_url }}">Get the app</a>
       </nav>
     </div>
   </header>

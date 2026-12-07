@@ -6,83 +6,121 @@ description: Message friends over LoRa radio with no cell signal or internet. Fr
 <div class="hero">
   <div class="wrap hero-grid">
     <div>
-      <p class="eyebrow">MeshCore LoRa mesh messenger</p>
-      <h1>Message over radio.<br><span class="grad">No cell signal needed.</span></h1>
-      <p class="lead">SwiftMesh is a free iPhone and iPad app for MeshCore companion radios. Send messages, share your location and manage your mesh with no cell service and no internet.</p>
+      <p class="kicker">For iPhone and iPad</p>
+      <h1>Your radio's <em>best</em> companion.</h1>
+      <p class="lead">SwiftMesh connects to your MeshCore LoRa radio so you can chat, map your network and manage repeaters, with no cell service or internet.</p>
       <div class="cta">
         <a href="{{ site.app_store_url }}" aria-label="Download SwiftMesh on the App Store">
           <img class="badge" src="{{ '/assets/img/app-store-badge.svg' | relative_url }}" alt="Download on the App Store">
         </a>
         <a class="btn" href="{{ '/getting-started.html' | relative_url }}">Getting started</a>
       </div>
-      <div class="pill-row">
-        <span class="pill">Free</span>
-        <span class="pill">No ads</span>
-        <span class="pill">No accounts</span>
-        <span class="pill">No tracking</span>
-        <span class="pill">iPhone &amp; iPad</span>
-      </div>
+      <ul class="facts">
+        <li>Free</li>
+        <li>No ads</li>
+        <li>No accounts</li>
+        <li>No tracking</li>
+      </ul>
     </div>
-    <div class="phones" aria-hidden="true">
+    <div class="hero-art" aria-hidden="true">
       <div class="phone"><img src="{{ '/assets/img/phone-01-chats.jpg' | relative_url }}" alt="" width="600" height="1304"></div>
-      <div class="phone"><img src="{{ '/assets/img/phone-03-map.jpg' | relative_url }}" alt="" width="600" height="1304"></div>
     </div>
   </div>
 </div>
 
-<section>
-  <div class="wrap">
-    <p class="eyebrow">What it does</p>
-    <h2>Everything your radio can do, in your pocket</h2>
-    <p class="sub">SwiftMesh pairs with a MeshCore companion radio and turns it into a full messenger, map and network toolkit.</p>
-    <div class="grid">
-      <div class="card"><span class="ico">MSG</span><h3>Messaging</h3><p>Direct messages and group channels with delivery status, replies, mentions, reactions and photos. Mute channels or get notified only when mentioned.</p></div>
-      <div class="card"><span class="ico">SOS</span><h3>Emergency reports</h3><p>Send and receive Emergency MECP reports that can break through Focus, so important alerts are not missed.</p></div>
-      <div class="card"><span class="ico">RF</span><h3>Radio control</h3><p>Connect over Bluetooth, Wi-Fi, or USB on Mac. Adjust radio settings, power, device name and location sharing, and administer repeaters and room servers.</p></div>
-      <div class="card"><span class="ico">MAP</span><h3>Map and offline maps</h3><p>See nodes on a map, check line of sight between them, and use offline maps when you are out of coverage.</p></div>
-      <div class="card"><span class="ico">DX</span><h3>Diagnostics</h3><p>Live packet monitor and stats, signal history, route tracing and coverage mapping to understand how your mesh really performs.</p></div>
-      <div class="card"><span class="ico">iOS</span><h3>Built for Apple devices</h3><p>Runs on iPhone and iPad, with widgets and Live Activities. Optional Home Assistant MQTT, MeshCore packet logger and TAK Gateway.</p></div>
+<div class="wrap rows">
+  <section class="row">
+    <div>
+      <h2>Talk to anyone on the mesh</h2>
+      <p>Direct messages and group channels, with everything you expect from a modern messenger.</p>
+      <ul>
+        <li>Delivery status, replies, mentions and reactions</li>
+        <li>Photos over the mesh</li>
+        <li>Mute channels or get notified only when mentioned</li>
+        <li>Emergency MECP reports that break through Focus</li>
+      </ul>
     </div>
+    <div class="row-art"><div class="phone"><img loading="lazy" src="{{ '/assets/img/phone-02-conversation.jpg' | relative_url }}" alt="A SwiftMesh conversation on iPhone" width="600" height="1304"></div></div>
+  </section>
+
+  <section class="row">
+    <div>
+      <h2>See your network on a map</h2>
+      <p>Know where your nodes are and whether they can actually hear each other.</p>
+      <ul>
+        <li>Nodes on the map, with offline maps for no-signal areas</li>
+        <li>Line-of-sight checks between two points</li>
+        <li>Coverage mapping while you drive or walk</li>
+        <li>Route tracing and signal history</li>
+      </ul>
+    </div>
+    <div class="row-art"><div class="phone"><img loading="lazy" src="{{ '/assets/img/phone-03-map.jpg' | relative_url }}" alt="Node map on iPhone" width="600" height="1304"></div></div>
+  </section>
+
+  <section class="row">
+    <div>
+      <h2>Control the radio itself</h2>
+      <p>Configure your companion radio, and reach repeaters and room servers from the same app.</p>
+      <ul>
+        <li>Connect over Bluetooth or Wi-Fi, or USB on Mac</li>
+        <li>Radio settings, power, device name and location sharing</li>
+        <li>Firmware 1.19 settings: buzzer, Bluetooth name, battery calibration, time zone and GPS</li>
+        <li>Administer repeaters and room servers</li>
+      </ul>
+    </div>
+    <div class="row-art"><div class="phone"><img loading="lazy" src="{{ '/assets/img/phone-06-device.jpg' | relative_url }}" alt="Device settings on iPhone" width="600" height="1304"></div></div>
+  </section>
+
+  <section class="row">
+    <div>
+      <h2>Watch the traffic</h2>
+      <p>A live view of what your radio hears, so troubleshooting is not guesswork.</p>
+      <ul>
+        <li>Live packet monitor and stats</li>
+        <li>A dashboard for your connected device</li>
+        <li>Contacts, repeaters and rooms in one list</li>
+      </ul>
+    </div>
+    <div class="row-art"><div class="phone"><img loading="lazy" src="{{ '/assets/img/phone-05-dashboard.jpg' | relative_url }}" alt="Dashboard on iPhone" width="600" height="1304"></div></div>
+  </section>
+</div>
+
+<section class="ipad">
+  <div class="wrap">
+    <h2>Roomy on iPad</h2>
+    <p>A sidebar, a wide map and a chat list side by side. SwiftMesh uses the big screen properly.</p>
+    <img src="{{ '/assets/img/ipad-03-map.jpg' | relative_url }}" alt="SwiftMesh map on iPad" width="1200" height="900">
   </div>
 </section>
 
-<section class="alt">
-  <div class="wrap">
-    <p class="eyebrow">Screenshots</p>
-    <h2>See it in action</h2>
-    <p class="sub">Chats, conversations, the node map, contacts and your device dashboard.</p>
-  </div>
-  <div class="wrap">
-    <div class="shots" tabindex="0" aria-label="iPhone screenshots">
-      <div class="phone"><img loading="lazy" src="{{ '/assets/img/phone-01-chats.jpg' | relative_url }}" alt="SwiftMesh chat list on iPhone" width="600" height="1304"></div>
-      <div class="phone"><img loading="lazy" src="{{ '/assets/img/phone-02-conversation.jpg' | relative_url }}" alt="A SwiftMesh conversation on iPhone" width="600" height="1304"></div>
-      <div class="phone"><img loading="lazy" src="{{ '/assets/img/phone-03-map.jpg' | relative_url }}" alt="Node map on iPhone" width="600" height="1304"></div>
-      <div class="phone"><img loading="lazy" src="{{ '/assets/img/phone-04-contacts.jpg' | relative_url }}" alt="Contacts list on iPhone" width="600" height="1304"></div>
-      <div class="phone"><img loading="lazy" src="{{ '/assets/img/phone-05-dashboard.jpg' | relative_url }}" alt="Dashboard on iPhone" width="600" height="1304"></div>
-      <div class="phone"><img loading="lazy" src="{{ '/assets/img/phone-06-device.jpg' | relative_url }}" alt="Device settings on iPhone" width="600" height="1304"></div>
-    </div>
-    <div class="ipad-shots">
-      <figure><img loading="lazy" src="{{ '/assets/img/ipad-01-chats.jpg' | relative_url }}" alt="SwiftMesh chats on iPad" width="1200" height="900"><figcaption>Chats on iPad</figcaption></figure>
-      <figure><img loading="lazy" src="{{ '/assets/img/ipad-03-map.jpg' | relative_url }}" alt="SwiftMesh map on iPad" width="1200" height="900"><figcaption>Map on iPad</figcaption></figure>
-    </div>
+<section class="extras">
+  <div class="wrap extras-grid">
+    <h2>Fits into the rest of your setup</h2>
+    <dl class="dl">
+      <div><dt>Widgets</dt><dd>Widgets and Live Activities keep your mesh in view.</dd></div>
+      <div><dt>Home Assistant</dt><dd>Optional MQTT connection, if you want it.</dd></div>
+      <div><dt>Packet logger</dt><dd>Optional MeshCore packet logger for network stats.</dd></div>
+      <div><dt>TAK Gateway</dt><dd>Optional gateway for TAK users.</dd></div>
+    </dl>
   </div>
 </section>
 
-<section>
+<section class="band">
   <div class="wrap">
-    <p class="eyebrow">Private by design</p>
     <h2>No accounts. No ads. No tracking.</h2>
-    <p class="sub">SwiftMesh talks to your own radio. There is no sign-up, no analytics, and the developer runs no servers that collect your messages or location. Read the full <a href="{{ '/privacy.html' | relative_url }}">Privacy Policy</a>.</p>
-    <div class="grid">
-      <div class="card"><h3>You need a radio</h3><p>SwiftMesh works with a MeshCore companion radio, such as a Heltec, RAK or LilyGO board running companion firmware. See <a href="{{ '/getting-started.html' | relative_url }}">Getting started</a>.</p></div>
-      <div class="card"><h3>Free to use</h3><p>No purchase, no subscription and no in-app ads.</p></div>
-      <div class="card"><h3>Need help?</h3><p>Check the <a href="{{ '/faq.html' | relative_url }}">FAQ and troubleshooting</a>, or visit <a href="{{ '/support.html' | relative_url }}">Support</a>.</p></div>
-    </div>
-    <div class="cta" style="margin-top:36px">
+    <p>SwiftMesh talks to your own radio. The developer runs no servers that collect your messages or location.</p>
+    <a href="{{ '/privacy.html' | relative_url }}">Read the Privacy Policy</a>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Ready when you are</h2>
+    <div class="cta">
       <a href="{{ site.app_store_url }}" aria-label="Download SwiftMesh on the App Store">
         <img class="badge" src="{{ '/assets/img/app-store-badge.svg' | relative_url }}" alt="Download on the App Store">
       </a>
-      <span class="note">Requires iOS or iPadOS 18.0 or later. Does not work without a MeshCore companion radio.</span>
+      <span class="note">Requires iOS or iPadOS 18.0 or later and a MeshCore companion radio. See <a href="{{ '/getting-started.html' | relative_url }}">Getting started</a> or the <a href="{{ '/faq.html' | relative_url }}">FAQ</a>.</span>
     </div>
   </div>
 </section>
