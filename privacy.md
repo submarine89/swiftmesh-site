@@ -1,9 +1,3 @@
----
-layout: page
-title: Privacy Policy
-description: "How SwiftMesh handles your data: it stays on your device and goes over your own radio."
----
-
 # SwiftMesh Privacy Policy
 
 Effective December 6, 2026
@@ -83,4 +77,4 @@ effective date.
 
 ## Contact
 
-Questions about privacy: jemitchell@icloud.com
+Questions about privacy: jim@bubbleheaddesigns.com
