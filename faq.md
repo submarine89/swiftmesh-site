@@ -43,7 +43,7 @@ Firmware 1.19 or later is recommended. Some settings in the app need it. Get fir
 
 <details markdown="1"><summary>Which iPhones and iPads are supported?</summary>
 <div markdown="1">
-SwiftMesh requires iOS or iPadOS 18.0 or later.
+SwiftMesh runs on iPhone, iPad and iPhone Duo, with layouts for large screens. It requires iOS or iPadOS 18.0 or later.
 </div>
 </details>
 

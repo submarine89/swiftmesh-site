@@ -38,7 +38,8 @@ First release on the App Store.
 
 **Everywhere**
 
-- iPhone and iPad, with widgets and Live Activities
+- iPhone, iPad and iPhone Duo, with layouts for large screens
+- Widgets and Live Activities
 - Optional Home Assistant MQTT, MeshCore packet logger and TAK Gateway
 
 **Private by design**
