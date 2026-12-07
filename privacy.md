@@ -6,7 +6,7 @@ description: "How SwiftMesh handles your data: it stays on your device and goes 
 
 # SwiftMesh Privacy Policy
 
-Effective December 6, 2026
+Effective December 7, 2026
 
 SwiftMesh is an app for MeshCore radio networks. It talks to your own MeshCore
 radio over Bluetooth or your local Wi-Fi network. The developer of
@@ -47,9 +47,12 @@ you choose:
 
 - **Maps.** Map tiles come from Apple Maps and the U.S. Geological Survey
   (USGS). Requesting tiles tells those services which area you are viewing.
-- **Line of sight.** Checking line of sight sends the two map points to
-  Open-Meteo's elevation service to get terrain heights. The result isn't
-  stored by the developer.
+- **Line of sight.** When you tap Analyze Line of Sight, SwiftMesh sends your
+  current location, the other node's location and points on the path between
+  them to Open-Meteo's elevation service (open-meteo.com) to get terrain
+  heights. Open-Meteo says its server logs may contain these coordinates and
+  your IP address, are not linked to your identity or shared, and are deleted
+  after 90 days. Nothing is sent unless you tap Analyze.
 - **Place names, translation and Mesh Analysis.** These use Apple's services,
   some of which run on your device. Apple's privacy policy applies.
 
@@ -58,7 +61,8 @@ you choose:
 SwiftMesh asks for your location only to show you on the map, share your
 position on the mesh when you choose, check line of sight, and record coverage
 while wardriving. Wardriving can continue with the screen off while a session
-is running. Your location is not sent to the developer.
+is running. Your location is not sent to the developer. The only service that
+receives it is Open-Meteo, and only when you analyze line of sight (see above).
 
 ## Reporting a problem
 
