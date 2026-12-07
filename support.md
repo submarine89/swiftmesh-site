@@ -1,3 +1,9 @@
+---
+layout: page
+title: Support
+description: "Get help with SwiftMesh: contact, requirements and common questions."
+---
+
 # SwiftMesh Support
 
 SwiftMesh is a free app for MeshCore LoRa mesh radios on iPhone and iPad.
@@ -34,4 +40,4 @@ subscriptions.
 
 ## Privacy
 
-See the [Privacy Policy](privacy.md).
+See the [Privacy Policy](privacy.html).

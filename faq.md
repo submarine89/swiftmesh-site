@@ -134,4 +134,4 @@ Sharing your position over the mesh uses your radio, not the internet. Offline m
 
 ## Still stuck {#still-stuck}
 
-In the app, go to **Settings > About > Report a Problem** and send a report. The **User Guide** is in the same place. You can also email [jemitchell@icloud.com](mailto:jemitchell@icloud.com) or visit [Support](support.html).
+In the app, go to **Settings > About > Report a Problem** and send a report. The **User Guide** is in the same place. You can also email [jim@bubbleheaddesigns.com](mailto:jim@bubbleheaddesigns.com) or visit [Support](support.html).
