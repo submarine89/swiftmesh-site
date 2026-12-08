@@ -53,6 +53,12 @@ you choose:
   heights. Open-Meteo says its server logs may contain these coordinates and
   your IP address, are not linked to your identity or shared, and are deleted
   after 90 days. Nothing is sent unless you tap Analyze.
+- **MeshCore map for paths.** If you turn on Use MeshCore Map for Paths
+  (Map Options, off by default), SwiftMesh downloads the public list of
+  repeaters from the official MeshCore map (map.meshcore.io) about once a
+  week. It only downloads: nothing about you or your radio is sent, apart
+  from the ordinary request (which includes your IP address). The filtering
+  to repeaters near you happens on your device.
 - **Place names, translation and Mesh Analysis.** These use Apple's services,
   some of which run on your device. Apple's privacy policy applies.
 
