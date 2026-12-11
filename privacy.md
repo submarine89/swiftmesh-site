@@ -1,12 +1,12 @@
 ---
 layout: page
 title: Privacy Policy
-description: "How SwiftMesh handles your data: it stays on your device and goes over your own radio."
+description: "How SwiftMesh handles your data: it stays on your device and your radio unless you turn on a feature that uses the internet."
 ---
 
 # SwiftMesh Privacy Policy
 
-Effective December 7, 2026
+Effective December 11, 2026
 
 SwiftMesh is an app for MeshCore radio networks. It talks to your own MeshCore
 radio over Bluetooth or your local Wi-Fi network. The developer of
@@ -40,14 +40,29 @@ you choose:
   broker's own privacy policy applies.
 - **Mesh-wide traffic.** If you turn on Show Mesh-Wide Traffic (Map
   Options, off by default), then while the Map is open SwiftMesh connects to
-  the source you choose and receives packets other observers heard. By
-  default that's Comchan's free public feed (mqtt.comchan.net), using the
-  shared login Comchan publishes; you can instead enter your own broker, or
-  sign in to your MeshCore MQTT network broker as your node (with your node's
-  public key and a token it signs). It only receives: nothing about you is
-  sent apart from the connection itself (which includes your IP address), and
-  the packets are shown on the map and not kept. The chosen broker's own
-  privacy policy applies.
+  the source you choose and receives packets other observers heard, to draw
+  their paths. It never sends your radio's packets or your position to the
+  feed, but connecting does send some things, and they differ by source:
+  - *Comchan's free public feed* (mqtt.comchan.net, the default, over TLS):
+    the shared login Comchan publishes, a random connection ID made fresh
+    each time, your IP address, and the regions you ask for (the airport
+    codes you typed, or every region if you left that empty). Nothing in
+    this identifies your radio.
+  - *Your own broker*: the address, login and regions you enter. The
+    password is kept in the Keychain. If you turn off TLS, the login and the
+    packets cross the network unencrypted; SwiftMesh warns you when you do.
+  - *Your MeshCore MQTT network broker*: SwiftMesh signs in as your node, so
+    the broker sees your node's public key (a lasting identifier of your
+    radio, the same one the packet logger uses), a short token your radio
+    signs that is valid for 24 hours, your IP address, and the region set in
+    that broker's settings. The private key never leaves the radio.
+
+  The regions you ask for say what you're interested in, not where you are.
+  Received packets stay in memory for up to 30 minutes (at most 1,500) and
+  are dropped when you turn the option off, change the source or quit the
+  app; they are never saved or sent out over your radio. What a broker keeps
+  about your connection is up to it; the chosen broker's own privacy policy
+  applies.
 - **MQTT (Home Assistant).** Sends your node's status to the MQTT broker you
   configure, usually your own.
 - **TAK Gateway.** Sends node positions and messages to the TAK server or local
