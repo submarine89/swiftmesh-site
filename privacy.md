@@ -38,6 +38,16 @@ you choose:
   your node's public key, name, model and firmware version, and a region code
   to the public MeshCore broker you select (for example LetsMesh). That
   broker's own privacy policy applies.
+- **Mesh-wide traffic.** If you turn on Show Mesh-Wide Traffic (Map
+  Options, off by default), then while the Map is open SwiftMesh connects to
+  the source you choose and receives packets other observers heard. By
+  default that's Comchan's free public feed (mqtt.comchan.net), using the
+  shared login Comchan publishes; you can instead enter your own broker, or
+  sign in to your MeshCore MQTT network broker as your node (with your node's
+  public key and a token it signs). It only receives: nothing about you is
+  sent apart from the connection itself (which includes your IP address), and
+  the packets are shown on the map and not kept. The chosen broker's own
+  privacy policy applies.
 - **MQTT (Home Assistant).** Sends your node's status to the MQTT broker you
   configure, usually your own.
 - **TAK Gateway.** Sends node positions and messages to the TAK server or local
