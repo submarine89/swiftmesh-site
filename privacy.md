@@ -6,33 +6,64 @@ description: "How SwiftMesh handles your data: it stays on your device and your 
 
 # SwiftMesh Privacy Policy
 
-Effective December 11, 2026
+Updated December 15, 2026 for SwiftMesh 1.0.2
 
-SwiftMesh is an app for MeshCore radio networks. It talks to your own MeshCore
-radio over Bluetooth or your local Wi-Fi network. The developer of
-SwiftMesh runs no servers and receives no data from the app.
+SwiftMesh connects to MeshCore radios. The developer does not operate a
+server that collects your mesh traffic. Some features contact other services,
+and you can choose to send a problem report.
 
-## What stays on your device
+## What stays on your devices
 
-Your messages, contacts, channels, node photos, map tracks, settings and
-diagnostics logs are stored on your iPhone or iPad and on your MeshCore
-radio. They are not sent to the developer. If you remove a
-device in SwiftMesh, its messages, contacts and channels are deleted from the
-app.
+SwiftMesh stores messages, contacts, channels, map tracks, settings and
+diagnostic logs locally on your iPhone, iPad or Mac. Your radio also keeps
+its own data. Widgets and a paired Apple Watch can display information from
+the app. Removing a radio profile in SwiftMesh removes its messages,
+contacts and channels from the app.
+
+Catch Me Up and Shorten Draft process text on your device. Catch Me Up
+selects excerpts from unread messages. Shorten Draft proposes changes
+for you to review before replacing your text.
+
+## Backups
+
+New app backups are encrypted with a password you supply. They can contain
+data across radio profiles, including conversations, scheduled messages,
+contacts, waypoints, location tracks and radio logs. You choose where to
+save the file. A storage provider such as iCloud Drive may sync the file to
+other devices. Keep your password separate from the backup.
+
+Restoring replaces local app data across profiles. Restored schedules stay
+on hold until you schedule the messages again. An older backup without a
+schedule clears the existing queue. Previously exported plain JSON files
+remain readable without a password. Deleting data from the app does not
+delete copies you exported.
 
 ## What goes over the radio
 
-Anything you send through SwiftMesh, such as messages, your node's name and
-adverts, and your location if you choose to share it, is sent by your radio
-over the MeshCore network. Other people's radios within range, and radios that
-repeat the message, can receive it. Channel and direct messages are encrypted
-by MeshCore; adverts, your node name and any location in an advert are not.
-Location sharing is off unless you turn it on.
+MeshCore encrypts channel and direct text messages. Radios that share a
+channel key can read messages on that channel. Adverts, node names and
+locations included in adverts can be received in the clear. You choose
+whether to share a location.
+
+**Nearby photos and voice clips.** SwiftMesh uses the microphone when
+you record a clip. A contact can request a photo or voice clip you offer.
+You approve each transfer. Other radios in range can receive the request,
+a public key prefix and the approved media. SwiftMesh cannot verify the
+requester's identity from a key prefix alone. Only share content you are
+comfortable broadcasting.
+
+## Local API on Mac
+
+If you enable the local API, clients with its access token can request
+status and send messages through your radio. By default the service is
+available only on your Mac. Allowing network access exposes the service
+to other devices on your network. It uses plain HTTP, so others on that
+network may see the token and traffic. Use only on a trusted network.
 
 ## Optional features that use the internet
 
-These are off until you turn them on, and they send data only to the service
-you choose:
+These integrations are off until you enable them. Each operator controls
+what it retains.
 
 - **MeshCore MQTT network (packet logger).** Sends the packets your radio hears,
   your node's public key, name, model and firmware version, and a region code
@@ -70,14 +101,18 @@ you choose:
 
 ## Services SwiftMesh uses to work
 
+- **Link previews.** SwiftMesh can contact websites and image hosts to
+  preview links in messages you send. Previews of received links are off
+  by default. Turning them on allows requests for links other people send
+  you. Sites can see your IP address and the requested resource.
 - **Maps.** Map tiles come from Apple Maps and the U.S. Geological Survey
   (USGS). Requesting tiles tells those services which area you are viewing.
-- **Line of sight.** When you tap Analyze Line of Sight, SwiftMesh sends your
+- **Line of sight.** When you tap Analyze Online, SwiftMesh sends your
   current location, the other node's location and points on the path between
   them to Open-Meteo's elevation service (open-meteo.com) to get terrain
   heights. Open-Meteo says its server logs may contain these coordinates and
   your IP address, are not linked to your identity or shared, and are deleted
-  after 90 days. Nothing is sent unless you tap Analyze.
+  after 90 days. See [Open-Meteo’s privacy terms](https://open-meteo.com/en/terms).
 - **MeshCore map for paths.** If you turn on Use MeshCore Map for Paths
   (Map Options, off by default), SwiftMesh downloads the public list of
   repeaters from the official MeshCore map (map.meshcore.io) about once a
@@ -89,9 +124,12 @@ you choose:
 
 ## Location
 
-SwiftMesh asks for your location only to show you on the map, share your
-position on the mesh when you choose, check line of sight, and record coverage
-while wardriving. Wardriving can continue with the screen off while a session
+SwiftMesh uses location to show your position, estimate distance, check
+line of sight, record coverage and share a position when you choose.
+Enabling route origins lets SwiftMesh save your device’s location for
+route history and nearby node retention while connected. Turning it off
+stops new origins from being saved. Clear the radio’s route history to
+remove saved origins. Wardriving can continue with the screen off while a session
 is running. Your location is not sent to the developer. It is sent to
 Open-Meteo when you analyze line of sight, and to the services you turn on
 above, as described in those sections.
