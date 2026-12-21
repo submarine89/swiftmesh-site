@@ -15,6 +15,7 @@ SwiftMesh is a free app for MeshCore LoRa mesh radios on iPhone and iPad.
   fastest way to get a problem fixed.
 - **Email:** jim@bubbleheaddesigns.com
 - **User Guide:** Settings > About > **User Guide** inside the app.
+- [Source Downloads]({{ "/source-downloads.html" | relative_url }}) by version and build.
 
 ## What you need
 
